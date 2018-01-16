@@ -1,6 +1,6 @@
 # Game
 Game itself is immutable.
 
-`string visibleName`
-`int id`
+* `string visibleName`
+* `int id`
 
